@@ -1,0 +1,21 @@
+CLAUDE.md
+CLAUDE.local.md
+.env
+node_modules/
+.next/
+prisma/dev.db
+
+# OS / editor junk
+.DS_Store
+
+# Build cache
+tsconfig.tsbuildinfo
+
+# Dev server logs
+logs.txt
+
+# Playwright MCP output and generated preview screenshots
+.playwright-mcp/
+pricing-orange.png
+testimonials-orange.png
+testimonials-restructured.png
